@@ -10,7 +10,7 @@ services:
   - Visual identity
   - Art direction
 cover: ../../assets/work/avera-real-estate/cover.jpg
-coverZoom: 1.5
+coverZoom: 1
 coverShape: tall
 coverAlt: >-
   Three Avera Real Estate posters hanging on a concrete wall above a wooden
