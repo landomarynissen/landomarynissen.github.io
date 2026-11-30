@@ -35,3 +35,6 @@ Thumbs.db
 .vscode/
 .idea/
 *.log
+
+# Private: CV, cover letters and job applications. Never upload.
+Recruiting/

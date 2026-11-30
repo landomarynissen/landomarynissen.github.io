@@ -26,11 +26,11 @@
   --glass-blur: blur(16px) saturate(1.5);
 
   /* Type families */
-  --font-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
-  --font-text: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --font-text: 'Schibsted Grotesk', 'Helvetica Neue', Arial, sans-serif;
 
   /* How the display type is set. Width is the "voice" of the system. */
-  --display-width: 112%;
+  --display-width: 100%;
   --display-weight: 600;
   --display-tracking: -0.02em;
   --display-leading: 0.98;
