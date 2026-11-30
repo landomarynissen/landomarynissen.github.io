@@ -11,7 +11,7 @@ services:
   - Art direction
 cover: ../../assets/work/avera-real-estate/cover.jpg
 coverZoom: 1.5
-coverShape: wide
+coverShape: tall
 coverAlt: >-
   Three Avera Real Estate posters hanging on a concrete wall above a wooden
   bench.
