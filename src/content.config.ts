@@ -22,6 +22,11 @@ const work = defineCollection({
       cover: image(), // the picture used on the home page and the work list
       coverShape: z.enum(['wide', 'tall']).default('wide'), // its shape on the home page
       coverAlt: z.string(),
+      // How the cover sits in its card on the home page (set in the editor):
+      // coverX / coverY: 0 = left/top, 50 = centre, 100 = right/bottom. coverZoom: 1 = no zoom.
+      coverX: z.number().min(0).max(100).optional(),
+      coverY: z.number().min(0).max(100).optional(),
+      coverZoom: z.number().min(1).max(3).optional(),
       hero: picture.optional(), // big picture at the top of the project page (default: the cover)
 
       intro: z.string(), // three sentences at most

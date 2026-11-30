@@ -70,6 +70,30 @@ content:
         required: true
         options:
           media: images
+      - name: coverX
+        label: Cover position, left to right
+        description: Which part of the cover shows in the card. 0 = left edge, 50 = centre, 100 = right edge. Empty = centre.
+        type: number
+        options:
+          min: 0
+          max: 100
+          step: 1
+      - name: coverY
+        label: Cover position, top to bottom
+        description: 0 = top, 50 = centre, 100 = bottom. Empty = centre.
+        type: number
+        options:
+          min: 0
+          max: 100
+          step: 1
+      - name: coverZoom
+        label: Cover zoom
+        description: 1 = fit the card, 1.5 = 50% closer, 2 = twice as close. Zoom moves toward the position above. Empty = 1.
+        type: number
+        options:
+          min: 1
+          max: 3
+          step: 0.05
       - name: coverShape
         label: Cover shape
         description: wide for landscape covers, tall for portrait covers.

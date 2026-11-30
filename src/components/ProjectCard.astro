@@ -11,11 +11,13 @@ const {
   eager = false, // true for the first picture on the page: load it right away
 } = Astro.props;
 
-const { title, tagline, cover, coverAlt } = project.data;
+const { title, tagline, cover, coverAlt, coverX = 50, coverY = 50, coverZoom = 1 } = project.data;
+// Where the picture sits in its frame and how far it is zoomed in (from the editor).
+const crop = `--x:${coverX}%;--y:${coverY}%;--zoom:${coverZoom}`;
 ---
 
 <a class="card" href={link(`/work/${project.id}/`)}>
-  <span class="card__media" style={`aspect-ratio:${shape}`}>
+  <span class="card__media" style={`aspect-ratio:${shape};${crop}`}>
     <Image
       src={cover}
       alt={coverAlt}
@@ -47,6 +49,9 @@ const { title, tagline, cover, coverAlt } = project.data;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: var(--x, 50%) var(--y, 50%);
+    transform-origin: var(--x, 50%) var(--y, 50%);
+    scale: var(--zoom, 1);
     transition: scale var(--time-page) var(--ease-out);
   }
 
@@ -63,7 +68,7 @@ const { title, tagline, cover, coverAlt } = project.data;
   /* With a mouse: the picture grows a touch when you point at it. */
   @media (hover: hover) and (pointer: fine) {
     .card:hover .card__media img {
-      scale: 1.02;
+      scale: calc(var(--zoom, 1) * 1.02);
     }
   }
 
@@ -73,7 +78,7 @@ const { title, tagline, cover, coverAlt } = project.data;
     }
 
     .card:hover .card__media img {
-      scale: none;
+      scale: var(--zoom, 1);
     }
   }
 </style>

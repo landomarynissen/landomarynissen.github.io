@@ -1,6 +1,6 @@
 ---
 // Home page: the name, one sentence, then the work: one big project and
-// the others in a grid of four.
+// the others in a grid of four tall (4:5) cards, because most of that work is portrait.
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import ProjectCard from '../components/ProjectCard.astro';
@@ -36,7 +36,7 @@ const [first, ...rest] = projects;
       {
         rest.map((project) => (
           <li class="reveal">
-            <ProjectCard project={project} />
+            <ProjectCard project={project} shape="4 / 5" />
           </li>
         ))
       }
